@@ -1,6 +1,8 @@
 This project demonstrates how to build, evaluate, and deploy a simple **machine learning classifier** using the Iris dataset.  
 The app is powered by **Streamlit** and predicts the species of an iris flower based on its sepal and petal measurements.  
 
+<img width="2738" height="1435" alt="image" src="https://github.com/user-attachments/assets/e392607f-8cc7-44df-95b5-a76a77adce28" />
+
 ## Tech Stack
 
 - Streamlit
@@ -37,3 +39,5 @@ Thank you for your time and consideration. I look forward to hearing from you.
 
 Best regards,
 Ares Solovyov
+
+
