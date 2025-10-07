@@ -37,12 +37,13 @@ streamlit run app.py
 
 - Email: ares.solovyov@gmail.com
 - LinkedIn: [ares.solovyov](https://www.linkedin.com/in/ares-solovyov-129618381/)
-- WhatsApp/Telegram: +380 073 123 5500
+- WhatsApp/Telegram: +39 371 593 1895
 
 Thank you for your time and consideration. I look forward to hearing from you.
 
 Best regards,
 Ares Solovyov
+
 
 
 
